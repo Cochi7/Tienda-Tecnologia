@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laura",
+    "apellido": "Fernández",
+    "email": "laura.fernandez@mail.com",
+    "contraseña": "laura123",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "Martín",
+    "apellido": "García",
+    "email": "martin.garcia@mail.com",
+    "contraseña": "martin456",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "Sofía",
+    "apellido": "Ruiz",
+    "email": "sofia.ruiz@mail.com",
+    "contraseña": "sofia789",
+    "activo": false
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 5001,
+    "id_usuario": 1,
+    "fecha": "2025-08-30",
+    "total": 650000.00,
+    "direccion": "Av. Belgrano 1234",
+    "productos": [
+      { "id": 102, "cantidad": 1 }
+    ],
+    "delivery": true
+  },
+  {
+    "id": 5002,
+    "id_usuario": 2,
+    "fecha": "2025-09-01",
+    "total": 590000.00,
+    "direccion": "Calle Rivadavia 789",
+    "productos": [
+      { "id": 201, "cantidad": 1 },
+      { "id": 202, "cantidad": 1 }
+    ],
+    "delivery": false
+  },
+  {
+    "id": 5003,
+    "id_usuario": 3,
+    "fecha": "2025-09-03",
+    "total": 590000.00,
+    "direccion": "San Martín 456",
+    "productos": [
+      { "id": 301, "cantidad": 1 },
+      { "id": 302, "cantidad": 1 }
+    ],
+    "delivery": true
+  }
+]

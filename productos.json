@@ -1,0 +1,56 @@
+[
+  {
+    "id": 101,
+    "categoria": "celulares",
+    "nombre": "Samsung Galaxy S23",
+    "desc": "Pantalla AMOLED 6.1'', 8GB RAM, 128GB",
+    "precio": 450000.00,
+    "imagen": "samsung_s23.jpg",
+    "disponible": true
+  },
+  {
+    "id": 102,
+    "categoria": "celulares",
+    "nombre": "iPhone 14",
+    "desc": "Pantalla Super Retina 6.1'', 6GB RAM, 128GB",
+    "precio": 650000.00,
+    "imagen": "iphone14.jpg",
+    "disponible": true
+  },
+  {
+    "id": 201,
+    "categoria": "electrodomesticos",
+    "nombre": "Heladera Samsung No Frost",
+    "desc": "Capacidad 300L, eficiencia A+",
+    "precio": 380000.00,
+    "imagen": "heladera_samsung.jpg",
+    "disponible": true
+  },
+  {
+    "id": 202,
+    "categoria": "electrodomesticos",
+    "nombre": "Microondas BGH",
+    "desc": "20L, función grill",
+    "precio": 95000.00,
+    "imagen": "microondas_bgh.jpg",
+    "disponible": false
+  },
+  {
+    "id": 301,
+    "categoria": "componentes_pc",
+    "nombre": "Procesador AMD Ryzen 5 5600X",
+    "desc": "6 núcleos, 12 hilos, 4.6GHz",
+    "precio": 210000.00,
+    "imagen": "ryzen5600x.jpg",
+    "disponible": true
+  },
+  {
+    "id": 302,
+    "categoria": "componentes_pc",
+    "nombre": "Placa de Video NVIDIA RTX 3060",
+    "desc": "12GB GDDR6",
+    "precio": 380000.00,
+    "imagen": "rtx3060.jpg",
+    "disponible": true
+  }
+]
